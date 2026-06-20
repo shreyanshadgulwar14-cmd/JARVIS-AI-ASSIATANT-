@@ -100,3 +100,13 @@ To compile the Python scripts into single-file portable Windows executables (`.e
 * **Lines of Source Code**: ~50,000+
 * **Stand-alone Executables**: 4
 * **System Settings & Keys**: Protected via custom `.gitignore` to prevent secret leaks.
+
+---
+
+## 📚 Detailed User Guides
+Want to learn how to use all the features? Check out our comprehensive guides:
+* [🤖 HYPER AI & Swarm Guide](HYPER_AI_FEATURES.md) - Learn how to interact with the 15 Swarm Agents and 50+ Expert modules.
+* [📝 Complete Features Guide](ALL_FEATURES_GUIDE.md) - Commands for Smart Home, Shopping, Device Control, and more.
+* [📐 Advanced Features & 3D Builder](ADVANCED_FEATURES_GUIDE.md) - Guide for the AI Coding IDE and 3D Model Builder.
+* [🧊 Holographic Viewer Guide](HOLOGRAPHIC_GUIDE.md) - How to use the Iron Man style holographic displays.
+* [🎙️ Wake Word Guide](WAKEWORD_GUIDE.md) - Setting up and using hands-free voice commands.
