@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# User Data & API Keys (CRITICAL to prevent key leaks!)
+data/
+laptop_assistant/data/
+
+# Media & Temp logs
+*.png
+*.jpg
+*.webp
+*.avi
+*.log
+*.txt
+error_check.txt
+result.txt
+voice.txt
+voice_engines.txt
+pyfiles.txt
+yt_data.json
+
+# ADB and Windows binaries/DLLs (unnecessary/too large for git)
+AdbWinApi.dll
+AdbWinUsbApi.dll
+adb.exe
+etc1tool.exe
+fastboot.exe
+hprof-conv.exe
+libwinpthread-1.dll
+make_f2fs.exe
+make_f2fs_casefold.exe
+mke2fs.exe
+sqlite3.exe
+platform-tools/
